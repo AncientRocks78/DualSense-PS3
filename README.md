@@ -114,6 +114,7 @@ On `/dev_hdd0/`:
 * Add this line:
   ```text
   /dev_hdd0/plugins/ds45pad/ds45pad_vsh.sprx
+   /dev_hdd0/plugins/ds45pad/ds45pad_game.sprx
   ```
   *(Ensure there is an empty newline at the end of the file).*
 
