@@ -105,6 +105,7 @@ Using **FTP** (via multiMAN or webMAN MOD) or a **FAT32 USB drive**:
    ```
 2. Copy the following files into that directory:
    * `ps3_ready/plugins/ds45pad/ds45pad_vsh.sprx` $\rightarrow$ `/dev_hdd0/plugins/ds45pad/ds45pad_vsh.sprx`
+   * `ps3_ready/plugins/ds45pad/ds45pad_game.sprx` $\rightarrow$ `/dev_hdd0/plugins/ds45pad/ds45pad_game.sprx`
    * `ps3_ready/plugins/ds45pad/ds45pad.txt` $\rightarrow$ `/dev_hdd0/plugins/ds45pad/ds45pad.txt`
    * `ps3_ready/plugins/ds45pad/ds45pad_devices.txt` $\rightarrow$ `/dev_hdd0/plugins/ds45pad/ds45pad_devices.txt`
 
@@ -114,7 +115,7 @@ On `/dev_hdd0/`:
 * Add this line:
   ```text
   /dev_hdd0/plugins/ds45pad/ds45pad_vsh.sprx
-   /dev_hdd0/plugins/ds45pad/ds45pad_game.sprx
+  /dev_hdd0/plugins/ds45pad/ds45pad_game.sprx
   ```
   *(Ensure there is an empty newline at the end of the file).*
 
